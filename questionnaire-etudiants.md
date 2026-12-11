@@ -16,6 +16,8 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Année : [x] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) : Binôme avec Grigorii Zhelezniakov
 
+présent au cours de du 11 décembre 
+
 ## 2. Parcours
 
 - Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention : Licence
